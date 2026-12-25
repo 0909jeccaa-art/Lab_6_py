@@ -1,0 +1,15 @@
+# Віртуальне оточення Python
+venv/
+.venv/
+
+# Кеш та скомпільовані файли Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Тимчасові файли та логи тестування
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+~$*.docx
